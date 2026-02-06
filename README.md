@@ -1,8 +1,12 @@
-# mono-depth-video
+# Monocular Depth Estimation and 3D Point Cloud Pipeline
 
 Monocular depth estimation on video using [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2), with 3D point cloud reconstruction and PyTorch vs ONNX benchmarking.
 
+**Per-frame depth estimation (RGB | predicted depth):**
+
 ![Side-by-side RGB and depth estimation](assets/depth_sidebyside.gif)
+
+**3D point cloud reconstructed from depth maps:**
 
 ![3D Point Cloud](assets/pointcloud.png)
 
